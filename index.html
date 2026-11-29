@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home | ModelSphere</title>
+<meta name="description" content="ModelSphere: learn Software Engineering and UML with short explanations, diagrams and a quiz.">
+<link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('ms-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){document.documentElement.dataset.theme='light'}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="index.html"><img src="assets/icons/logo.svg" alt="" width="28" height="28">ModelSphere</a>
+<nav id="nav" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="learn.html">Learn</a><a href="uml.html">UML</a><a href="practice.html">Practice</a><a href="about.html">About</a></nav>
+<button class="icon" id="theme" aria-label="Toggle dark mode" aria-pressed="false">☾</button>
+<button class="icon" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav">☰</button>
+</div></header>
+<main id="main">
+<div class="wrap hero">
+<div><h1>Understand Software Engineering. Visualize Every Model.</h1>
+<p>Short explanations, clear UML diagrams and a ten-question quiz for university students. No sign-up, no clutter.</p>
+<div class="cta"><a class="btn pri" href="learn.html">Start Learning</a><a class="btn" href="uml.html">Explore UML</a></div></div>
+<figure class="fig"><div class="diagram" role="img" aria-label="Sample sequence diagram of a student login" data-src="sequenceDiagram
+ actor S as Student
+ participant W as Web Page
+ participant D as Database
+ S->>W: Log in
+ W->>D: Check user
+ D-->>W: Valid
+ W-->>S: Dashboard">Loading diagram…</div><figcaption>A sequence diagram, one of four UML diagrams you will learn.</figcaption></figure>
+</div>
+<section class="sec"><div class="wrap"><h2>Featured topics</h2>
+<div class="grid">
+<a class="card" href="learn.html#sdlc"><h3>SDLC</h3><p>The stages every software project goes through.</p></a>
+<a class="card" href="learn.html#agile"><h3>Agile Methodology</h3><p>Build in short cycles and adapt to feedback.</p></a>
+<a class="card" href="learn.html#scrum"><h3>Scrum Framework</h3><p>Roles, sprints and meetings explained simply.</p></a>
+<a class="card" href="learn.html#testing"><h3>Software Testing</h3><p>Levels and types of testing with examples.</p></a>
+</div></div></section>
+<section class="sec"><div class="wrap"><h2>Four diagrams, one page each idea</h2>
+<div class="grid">
+<a class="card" href="uml.html#usecase"><h3>Use Case</h3><p>What users can do with the system.</p></a>
+<a class="card" href="uml.html#class"><h3>Class</h3><p>The structure of the code.</p></a>
+<a class="card" href="uml.html#sequence"><h3>Sequence</h3><p>Messages in time order.</p></a>
+<a class="card" href="uml.html#activity"><h3>Activity</h3><p>Workflows and decisions.</p></a>
+</div><p style="margin-top:1.5rem">Ready to check yourself? <a href="practice.html">Take the quiz</a>.</p></div></section>
+</main>
+<footer><div class="wrap">ModelSphere is a free study aid for Software Engineering and UML. <a href="about.html">About the project</a></div></footer>
+<script src="js/main.js" defer></script>
+</body>
+</html>
