@@ -18,13 +18,6 @@ ModelSphere/
 └── README.md
 ```
 
-## Run locally
-Open `index.html` in a browser. If diagrams do not appear in your browser, serve the folder instead: `python -m http.server 8000` and visit http://localhost:8000.
-
-## Deploy on GitHub Pages
-1. Create a repository and push the contents of this folder to the `main` branch.
-2. Open Settings > Pages, choose "Deploy from a branch", select `main` and `/ (root)`, then Save.
-3. Your site appears at `https://<username>.github.io/<repo>/` in a minute or two.
 
 ## Customize
 - Colors, spacing, fonts: variables at the top of `css/style.css`.
